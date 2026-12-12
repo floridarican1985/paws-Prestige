@@ -5,8 +5,8 @@
  * Database and serves opponents from real player entries.
  */
 
-export type SpeciesId =
-  'golden' | 'mainecoon' | 'lop' | 'macaw' | 'ferret' | 'fox'
+export type SpeciesId = 'golden' | 'mainecoon' | 'lop' | 'macaw' | 'ferret' | 'fox' | 'lion' | 'cheetah' | 'gerbil' | 'hamster' | 'bengal' | 'ragdoll' | 'crocodile' | 'hippo' | 'German Shepherd' | 'poodle' | 'Chihuahua' | 
+
 export type BodyPlan = 'dog' | 'cat' | 'rabbit' | 'bird' | 'ferret' | 'fox'
 export type ZoneId = 'nooks' | 'lounge' | 'backyard' | 'arena'
 export type ContestType = 'agility' | 'tricks' | 'prestige'
@@ -298,6 +298,31 @@ export const SPECIES: Species[] = [
       },
     ],
     suggestedNames: ['Rook', 'Saffron', 'Vixen', 'Fable'],
+  {
+    id: 'cheetah',
+    name: 'Cheetah',
+    plan: 'cat',
+    image: '/img/pet-cheetah.jpg',
+    blurb: 'Built for pure speed with unmatched agility and keen focus.',
+    temperament: 'Swift · Alert',
+    aptitude: { agility: 10, tricks: 6, prestige: 8 },
+    coats: [
+      { id: 'spotted', name: 'Savanna Spotted', primary: '#d99b52', secondary: '#f5e1c0', accent: '#1f1812', sheen: '#ffe4b5' },
+      { id: 'king', name: 'King Cheetah', primary: '#c8863b', secondary: '#edd3a8', accent: '#140f0a', sheen: '#ffd79a' },
+    ],
+    suggestedNames: ['Dash', 'Blitz', 'Savanna', 'Sable'],
+  },
+  {
+    id: 'gerbil',
+    name: 'Mongolian Gerbil',
+    plan: 'ferret',
+    image: '/img/pet-gerbil.jpg',
+    blur: 'Curious, social burrower with boundless energy and quick reflexes.',
+    temperament: 'Curious · Nimble',
+    aptitude: { agility: 8, tricks: 7, prestige: 5 },
+    coats: [
+      { id: 'agouti', name: 'Golden Agouti', primary: '#b57c44', secondary: '#f2e6d5', accent: '#2b1e14', sheen:
+
   },
 ]
 
