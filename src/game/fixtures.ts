@@ -304,7 +304,7 @@ export const SPECIES: Species[] = [
     plan: 'cat',
     image: '/img/pet-cheetah.jpg',
     blurb: 'Built for pure speed with unmatched agility and keen focus.',
-    temperament: 'Swift · Alert',
+    temperament: 'Swift, · Alert',
     aptitude: { agility: 10, tricks: 6, prestige: 8 },
     coats: [
       { id: 'spotted', name: 'Savanna Spotted', primary: '#d99b52', secondary: '#f5e1c0', accent: '#1f1812', sheen: '#ffe4b5' },
@@ -318,7 +318,7 @@ export const SPECIES: Species[] = [
     plan: 'ferret',
     image: '/img/pet-gerbil.jpg',
     blur: 'Curious, social burrower with boundless energy and quick reflexes.',
-    temperament: 'Curious · Nimble',
+    temperament: 'Curious, · Nimble',
     aptitude: { agility: 8, tricks: 7, prestige: 5 },
     coats: [
       { id: 'agouti', name: 'Golden Agouti', primary: '#b57c44', secondary: '#f2e6d5', accent: '#2b1e14', sheen:
