@@ -103,7 +103,8 @@ function Landing() {
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-3">
               <Button
-                asChild onClick={() => netlifyIdentity.open()}
+                asChild onClick={(e) => e.preventDefault(); netlifyIdentity.open(); }
+
                 size="lg"
                 className="h-12 rounded-full bg-gold px-7 text-base font-bold text-accent-foreground shadow-lg shadow-black/30 hover:bg-gold/90"
               >
