@@ -1,3 +1,4 @@
+import netlifyIdentity from 'netlify-identity-widget'; 
 import { createRouter } from '@tanstack/react-router'
 import { RouteErrorPage } from '@/components/error-pages'
 
@@ -12,7 +13,7 @@ export const getRouter = () => {
     scrollRestoration: true,
     defaultPreloadStaleTime: 0,
   })
-
+netlifyIdentity.init();
   return router
 }
 
