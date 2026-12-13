@@ -5,7 +5,22 @@
  * Database and serves opponents from real player entries.
  */
 
-export type SpeciesId = 'golden' | 'mainecoon' | 'lop' | 'macaw' | 'ferret' | 'fox' | 'lion' | 'cheetah' | 'gerbil' | 'hamster' | 'bengal' | 'ragdoll' | 'crocodile' | 'hippo' | 'German Shepherd' | 'poodle' | 'Chihuahua' | 
+export type SpeciesId =
+  | 'golden'
+  | 'mainecoon'
+  | 'lop'
+  | 'macaw'
+  | 'ferret'
+  | 'fox'
+  | 'lion'
+  | 'cheetah'
+  | 'gerbil'
+  | 'hamster'
+  | 'bengal'
+  | 'ragdoll'
+  | 'German Shepherd'
+  | 'poodle'
+  | 'Chihuahua'
 
 export type BodyPlan = 'dog' | 'cat' | 'rabbit' | 'bird' | 'ferret' | 'fox'
 export type ZoneId = 'nooks' | 'lounge' | 'backyard' | 'arena'
@@ -298,31 +313,245 @@ export const SPECIES: Species[] = [
       },
     ],
     suggestedNames: ['Rook', 'Saffron', 'Vixen', 'Fable'],
+  },
+  {
+    id: 'lion',
+    name: 'Lioness',
+    plan: 'cat',
+    image: '/img/pet-lioness.png',
+    blurb:
+      'Powerful, calm and regal — muscle over the whole agility course.',
+    temperament: 'Regal · Mighty',
+    aptitude: { agility: 8, tricks: 5, prestige: 10 },
+    coats: [
+      {
+        id: 'tawny',
+        name: 'Savanna Tawny',
+        primary: '#c29a5e',
+        secondary: '#e6d2a8',
+        accent: '#5a3d20',
+        sheen: '#ffe0b0',
+      },
+      {
+        id: 'dusk',
+        name: 'Dusk Lioness',
+        primary: '#9a7248',
+        secondary: '#cbb387',
+        accent: '#3d2a14',
+        sheen: '#ffd9a0',
+      },
+    ],
+    suggestedNames: ['Nala', 'Sarabi', 'Amara', 'Zuri'],
+  },
   {
     id: 'cheetah',
     name: 'Cheetah',
     plan: 'cat',
-    image: '/img/pet-cheetah.jpg',
+    image: '/img/pet-cheetah.png',
     blurb: 'Built for pure speed with unmatched agility and keen focus.',
-    temperament: 'Swift, · Alert',
+    temperament: 'Swift · Alert',
     aptitude: { agility: 10, tricks: 6, prestige: 8 },
     coats: [
       { id: 'spotted', name: 'Savanna Spotted', primary: '#d99b52', secondary: '#f5e1c0', accent: '#1f1812', sheen: '#ffe4b5' },
       { id: 'king', name: 'King Cheetah', primary: '#c8863b', secondary: '#edd3a8', accent: '#140f0a', sheen: '#ffd79a' },
     ],
-    suggestedNames: ['Dash', 'Blitz', 'Savanna', 'Sable'],
+    suggestedNames: ['Jewels', 'Dash', 'Blitz', 'Savanna'],
   },
   {
     id: 'gerbil',
     name: 'Mongolian Gerbil',
     plan: 'ferret',
-    image: '/img/pet-gerbil.jpg',
-    blur: 'Curious, social burrower with boundless energy and quick reflexes.',
-    temperament: 'Curious, · Nimble',
+    image: '/img/pet-gerbil.png',
+    blurb: 'Curious, social burrower with boundless energy and quick reflexes.',
+    temperament: 'Curious · Nimble',
     aptitude: { agility: 8, tricks: 7, prestige: 5 },
     coats: [
-      { id: 'agouti', name: 'Golden Agouti', primary: '#b57c44', secondary: '#f2e6d5', accent: '#2b1e14', sheen:
-
+      {
+        id: 'agouti',
+        name: 'Golden Agouti',
+        primary: '#b57c44',
+        secondary: '#f2e6d5',
+        accent: '#2b1e14',
+        sheen: '#ffdca8',
+      },
+      {
+        id: 'dove',
+        name: 'Dove Grey',
+        primary: '#9a97a0',
+        secondary: '#e8e6ea',
+        accent: '#2e2c30',
+        sheen: '#f2f0f4',
+      },
+    ],
+    suggestedNames: ['Pip', 'Nugget', 'Scamper', 'Toby'],
+  },
+  {
+    id: 'hamster',
+    name: 'Golden Hamster',
+    plan: 'ferret',
+    image: '/img/pet-hamster.png',
+    blurb: 'Round, cheeky and surprisingly quick on a sprint wheel.',
+    temperament: 'Sweet · Busy',
+    aptitude: { agility: 6, tricks: 7, prestige: 6 },
+    coats: [
+      {
+        id: 'golden',
+        name: 'Classic Golden',
+        primary: '#d09a4e',
+        secondary: '#f7ecd9',
+        accent: '#4a3018',
+        sheen: '#ffe6b8',
+      },
+      {
+        id: 'panda-ham',
+        name: 'Panda',
+        primary: '#3b3633',
+        secondary: '#f8f5f0',
+        accent: '#1a1715',
+        sheen: '#e8e0d4',
+      },
+    ],
+    suggestedNames: ['Biscuit', 'Mochi', 'Poppy', 'Gus'],
+  },
+  {
+    id: 'bengal',
+    name: 'Bengal Cat',
+    plan: 'cat',
+    image: '/img/pet-bengal.png',
+    blurb: 'A wild-pattern athlete that treats every obstacle like a jungle.',
+    temperament: 'Athletic · Bold',
+    aptitude: { agility: 9, tricks: 7, prestige: 8 },
+    coats: [
+      {
+        id: 'rosette',
+        name: 'Golden Rosette',
+        primary: '#c98e4a',
+        secondary: '#f0dfc0',
+        accent: '#241708',
+        sheen: '#ffe2a8',
+      },
+      {
+        id: 'snow',
+        name: 'Snow Marble',
+        primary: '#d9c9b0',
+        secondary: '#f5efe4',
+        accent: '#6a5236',
+        sheen: '#fff2dc',
+      },
+    ],
+    suggestedNames: ['Raja', 'Jungle', 'Ember', 'Suki'],
+  },
+  {
+    id: 'ragdoll',
+    name: 'Ragdoll Cat',
+    plan: 'cat',
+    image: '/img/pet-ragdoll.png',
+    blurb: 'A silken gentle giant with sky-blue eyes and show-ring poise.',
+    temperament: 'Plush · Mellow',
+    aptitude: { agility: 5, tricks: 7, prestige: 10 },
+    coats: [
+      {
+        id: 'sealpoint',
+        name: 'Seal Point',
+        primary: '#e8ddcc',
+        secondary: '#faf5ec',
+        accent: '#3d2b20',
+        sheen: '#fff6e8',
+      },
+      {
+        id: 'bluepoint',
+        name: 'Blue Point',
+        primary: '#dde2e8',
+        secondary: '#f7f9fb',
+        accent: '#4a5560',
+        sheen: '#ffffff',
+      },
+    ],
+    suggestedNames: ['Willow', 'Cloud', 'Maple', 'Blue'],
+  },
+  {
+    id: 'German Shepherd',
+    name: 'German Shepherd',
+    plan: 'dog',
+    image: '/img/pet-shepherd.png',
+    blurb: 'Focused, fearless and precise — a natural champion on course.',
+    temperament: 'Brave · Focused',
+    aptitude: { agility: 9, tricks: 8, prestige: 7 },
+    coats: [
+      {
+        id: 'saddle',
+        name: 'Classic Saddle',
+        primary: '#6e5636',
+        secondary: '#d9c39a',
+        accent: '#1f1710',
+        sheen: '#e0bd80',
+      },
+      {
+        id: 'sable',
+        name: 'Sable',
+        primary: '#8a6a40',
+        secondary: '#c9ab7c',
+        accent: '#241a10',
+        sheen: '#d9b070',
+      },
+    ],
+    suggestedNames: ['Rex', 'Astra', 'Kaiser', 'Freya'],
+  },
+  {
+    id: 'poodle',
+    name: 'Standard Poodle',
+    plan: 'dog',
+    image: '/img/pet-poodle.png',
+    blurb: 'Elegant and whip-smart, with a spring in every step.',
+    temperament: 'Elegant · Sharp',
+    aptitude: { agility: 8, tricks: 10, prestige: 9 },
+    coats: [
+      {
+        id: 'pearl',
+        name: 'Pearl White',
+        primary: '#f2ede4',
+        secondary: '#fbf8f1',
+        accent: '#4a3a2c',
+        sheen: '#ffffff',
+      },
+      {
+        id: 'apricot',
+        name: 'Apricot',
+        primary: '#dfa45c',
+        secondary: '#f4dcae',
+        accent: '#5a3a1c',
+        sheen: '#ffe4b0',
+      },
+    ],
+    suggestedNames: ['Coco', 'Remy', 'Gigi', 'Preston'],
+  },
+  {
+    id: 'Chihuahua',
+    name: 'Chihuahua',
+    plan: 'dog',
+    image: '/img/pet-chihuahua.png',
+    blurb: 'Tiny, bold and apple-headed — big heart, bigger ears.',
+    temperament: 'Bold · Devoted',
+    aptitude: { agility: 7, tricks: 9, prestige: 7 },
+    coats: [
+      {
+        id: 'fawn',
+        name: 'Fawn & Cream',
+        primary: '#c99a62',
+        secondary: '#f2e4cc',
+        accent: '#3d2a1a',
+        sheen: '#ffe6c0',
+      },
+      {
+        id: 'blacktan',
+        name: 'Black & Tan',
+        primary: '#33291f',
+        secondary: '#c99a62',
+        accent: '#171008',
+        sheen: '#c9a878',
+      },
+    ],
+    suggestedNames: ['Tiro', 'Pepito', 'Luna', 'Coco'],
   },
 ]
 
